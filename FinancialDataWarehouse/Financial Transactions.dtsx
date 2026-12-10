@@ -11,80 +11,10 @@
   DTS:LocaleID="2057"
   DTS:ObjectName="Financial Transactions"
   DTS:PackageType="5"
-  DTS:VersionBuild="20"
-  DTS:VersionGUID="{E45B0F56-7E81-45D6-936D-5E553C9DFCD7}">
+  DTS:VersionBuild="21"
+  DTS:VersionGUID="{1AB90520-4C9C-4ED9-9D76-956DD132F916}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
-  <DTS:ConnectionManagers>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[CSV Suppliers]"
-      DTS:CreationName="FLATFILE"
-      DTS:DTSID="{6CCE71C9-C7B7-4249-8827-262790ECFE1C}"
-      DTS:ObjectName="CSV Suppliers">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:Format="Delimited"
-          DTS:LocaleID="2057"
-          DTS:HeaderRowDelimiter="_x000D__x000A_"
-          DTS:ColumnNamesInFirstDataRow="True"
-          DTS:RowDelimiter=""
-          DTS:TextQualifier="_x003C_none_x003E_"
-          DTS:CodePage="1252"
-          DTS:ConnectionString="C:\Users\peter\Desktop\suppliers.csv.csv">
-          <DTS:FlatFileColumns>
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="50"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="supplier_id"
-              DTS:DTSID="{28CE5431-4B9C-4959-B4E7-C166A428196B}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="50"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="supplier_name"
-              DTS:DTSID="{A4F6498E-B84C-4137-83E5-8A4B22D7DB49}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="50"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="contact_name"
-              DTS:DTSID="{10EB36BB-E411-45B7-AAD5-9B9E3934E32D}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x000D__x000A_"
-              DTS:MaximumWidth="50"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="phone"
-              DTS:DTSID="{B0749F75-587E-4FE7-9BBE-578686175B41}"
-              DTS:CreationName="" />
-          </DTS:FlatFileColumns>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[Excel  Exchange Rates]"
-      DTS:CreationName="EXCEL"
-      DTS:DTSID="{4733AA47-5F8E-462F-8A4D-DAE1EA69FA35}"
-      DTS:ObjectName="Excel  Exchange Rates">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectRetryCount="0"
-          DTS:ConnectRetryInterval="0"
-          DTS:ConnectionString="Provider=Microsoft.ACE.OLEDB.16.0;Data Source=C:\Users\peter\Desktop\exchange_rates.xlsx;Extended Properties=&quot;EXCEL 12.0 XML;HDR=YES&quot;;" />
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-  </DTS:ConnectionManagers>
   <DTS:Variables />
   <DTS:Executables>
     <DTS:Executable
@@ -815,8 +745,8 @@
               <connections>
                 <connection
                   refId="Package\exchange_rates\Excel Source exchange rates.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Excel  Exchange Rates]"
-                  connectionManagerRefId="Package.ConnectionManagers[Excel  Exchange Rates]"
+                  connectionManagerID="{4733AA47-5F8E-462F-8A4D-DAE1EA69FA35}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[Excel  Exchange Rates]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
               </connections>
@@ -1218,8 +1148,8 @@
               <connections>
                 <connection
                   refId="Package\suppliers\Flat File Source - suppliers.Connections[FlatFileConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CSV Suppliers]"
-                  connectionManagerRefId="Package.ConnectionManagers[CSV Suppliers]"
+                  connectionManagerID="{6CCE71C9-C7B7-4249-8827-262790ECFE1C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CSV Suppliers]"
                   name="FlatFileConnection" />
               </connections>
               <outputs>
@@ -1508,9 +1438,17 @@
           Id="Package\suppliers"
           TopLeft="375,113" />
         <NodeLayout
+          Size="197,42"
+          Id="Package\truncate exchange rates"
+          TopLeft="72,31" />
+        <NodeLayout
           Size="225,42"
           Id="Package\truncate financial transactions"
           TopLeft="194,224" />
+        <NodeLayout
+          Size="166,42"
+          Id="Package\truncate suppliers"
+          TopLeft="346,30" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
           TopLeft="309.25,266">
@@ -1533,14 +1471,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="197,42"
-          Id="Package\truncate exchange rates"
-          TopLeft="72,31" />
-        <NodeLayout
-          Size="166,42"
-          Id="Package\truncate suppliers"
-          TopLeft="346,30" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
           TopLeft="174,73">

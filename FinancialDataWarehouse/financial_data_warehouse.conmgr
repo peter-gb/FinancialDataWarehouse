@@ -3,6 +3,8 @@
   DTS:ObjectName="financial_data_warehouse"
   DTS:DTSID="{E5303FA4-5355-4371-B943-A155B05BA81A}"
   DTS:CreationName="OLEDB">
+  <DTS:PropertyExpression
+    DTS:Name="ServerName">@[$Project::Financial_data_warehouse_ServerName]</DTS:PropertyExpression>
   <DTS:ObjectData>
     <DTS:ConnectionManager
       DTS:ConnectRetryCount="1"
