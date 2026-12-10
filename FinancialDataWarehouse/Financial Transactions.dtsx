@@ -11,8 +11,8 @@
   DTS:LocaleID="2057"
   DTS:ObjectName="Financial Transactions"
   DTS:PackageType="5"
-  DTS:VersionBuild="21"
-  DTS:VersionGUID="{1AB90520-4C9C-4ED9-9D76-956DD132F916}">
+  DTS:VersionBuild="25"
+  DTS:VersionGUID="{6139EE68-912B-4E8B-A61B-7566741D0B17}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -178,6 +178,24 @@
                       dataType="str"
                       length="10"
                       name="currency" />
+                    <externalMetadataColumn
+                      refId="Package\CustomerTransactions\Destination Financial Transactions DWH.Inputs[OLE DB Destination Input].ExternalColumns[customer_name]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="customer_name" />
+                    <externalMetadataColumn
+                      refId="Package\CustomerTransactions\Destination Financial Transactions DWH.Inputs[OLE DB Destination Input].ExternalColumns[customer_email]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      name="customer_email" />
+                    <externalMetadataColumn
+                      refId="Package\CustomerTransactions\Destination Financial Transactions DWH.Inputs[OLE DB Destination Input].ExternalColumns[phone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="phone" />
                   </externalMetadataColumns>
                 </input>
               </inputs>
@@ -1428,41 +1446,53 @@
         <NodeLayout
           Size="190,42"
           Id="Package\CustomerTransactions"
-          TopLeft="217,318" />
+          TopLeft="952,209" />
         <NodeLayout
           Size="157,42"
           Id="Package\exchange_rates"
-          TopLeft="99,113" />
+          TopLeft="435,277" />
         <NodeLayout
           Size="123,42"
           Id="Package\suppliers"
-          TopLeft="375,113" />
+          TopLeft="448,125" />
         <NodeLayout
           Size="197,42"
           Id="Package\truncate exchange rates"
-          TopLeft="72,31" />
+          TopLeft="144,279" />
         <NodeLayout
           Size="225,42"
           Id="Package\truncate financial transactions"
-          TopLeft="194,224" />
+          TopLeft="603,201" />
         <NodeLayout
           Size="166,42"
           Id="Package\truncate suppliers"
-          TopLeft="346,30" />
+          TopLeft="148,121" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="309.25,266">
+          TopLeft="828,222">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,52"
+              EndConnector="124,8"
               Start="0,0"
-              End="0,44.5">
+              End="116.5,8">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,44.5" />
+                    End="58,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="58,0"
+                    Point2="62,0"
+                    Point3="62,4" />
+                  <mssgle:LineSegment
+                    End="62,4" />
+                  <mssgle:CubicBezierSegment
+                    Point1="62,4"
+                    Point2="62,8"
+                    Point3="66,8" />
+                  <mssgle:LineSegment
+                    End="116.5,8" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1473,18 +1503,18 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="174,73">
+          TopLeft="341,299">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,40"
+              EndConnector="94,0"
               Start="0,0"
-              End="0,32.5">
+              End="86.5,0">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,32.5" />
+                    End="86.5,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1495,18 +1525,18 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 2]"
-          TopLeft="432.75,72">
+          TopLeft="314,144">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,41"
+              EndConnector="134,0"
               Start="0,0"
-              End="0,33.5">
+              End="126.5,0">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,33.5" />
+                    End="126.5,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1517,30 +1547,30 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 3]"
-          TopLeft="177.5,155">
+          TopLeft="513.5,277">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="92.8333333333334,69"
+              EndConnector="202,-34"
               Start="0,0"
-              End="92.8333333333334,61.5">
+              End="202,-26.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,37.107678729038" />
+                    End="0,-13" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,37.107678729038"
-                    Point2="0,41.107678729038"
-                    Point3="4,41.107678729038" />
+                    Point1="0,-13"
+                    Point2="0,-17"
+                    Point3="4,-17" />
                   <mssgle:LineSegment
-                    End="88.8333333333334,41.107678729038" />
+                    End="198,-17" />
                   <mssgle:CubicBezierSegment
-                    Point1="88.8333333333334,41.107678729038"
-                    Point2="92.8333333333334,41.107678729038"
-                    Point3="92.8333333333334,45.107678729038" />
+                    Point1="198,-17"
+                    Point2="202,-17"
+                    Point3="202,-21" />
                   <mssgle:LineSegment
-                    End="92.8333333333334,61.5" />
+                    End="202,-26.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1551,30 +1581,30 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 4]"
-          TopLeft="436.5,155">
+          TopLeft="509.5,167">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-93.8333333333334,69"
+              EndConnector="206,34"
               Start="0,0"
-              End="-93.8333333333334,61.5">
+              End="206,26.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,37.107678729038" />
+                    End="0,13" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,37.107678729038"
-                    Point2="0,41.107678729038"
-                    Point3="-4,41.107678729038" />
+                    Point1="0,13"
+                    Point2="0,17"
+                    Point3="4,17" />
                   <mssgle:LineSegment
-                    End="-89.8333333333334,41.107678729038" />
+                    End="202,17" />
                   <mssgle:CubicBezierSegment
-                    Point1="-89.8333333333334,41.107678729038"
-                    Point2="-93.8333333333334,41.107678729038"
-                    Point3="-93.8333333333334,45.107678729038" />
+                    Point1="202,17"
+                    Point2="206,17"
+                    Point3="206,21" />
                   <mssgle:LineSegment
-                    End="-93.8333333333334,61.5" />
+                    End="206,26.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -1590,7 +1620,7 @@
     design-time-name="Package\CustomerTransactions">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
           Size="227,42"
           Id="Package\CustomerTransactions\Source Financial Transactions"
@@ -1618,9 +1648,7 @@
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -1746,7 +1774,7 @@
     design-time-name="Package\suppliers">
     <LayoutInfo>
       <GraphLayout
-        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="211,42"
           Id="Package\suppliers\Destination - dwh suppliers"
@@ -1778,7 +1806,9 @@
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -1800,7 +1830,9 @@
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
